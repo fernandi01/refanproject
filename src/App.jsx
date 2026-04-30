@@ -6,9 +6,8 @@ function App() {
     <main className="antialiased">
       <Hero />
       <Services />
-      {/* Anda bisa menambahkan Footer atau Portfolio Section di sini nanti */}
     </main>
   );
-}
+} // Kurung tutup ini yang sebelumnya hilang!
 
 export default App;

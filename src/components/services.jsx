@@ -1,18 +1,15 @@
 const services = [
   {
-    // Tambahkan kurung kurawal pembuka di sini
     title: "Premium Body Wrap",
     area: "Jakarta & Depok",
     desc: "Transformasi warna total dengan finishing matte, satin, atau gloss dari material ternama.",
   },
   {
-    // Dan di sini
     title: "Paint Protection Film",
     area: "Kemanggisan & Sekitarnya",
     desc: "Proteksi ultra-bening yang menyembuhkan diri sendiri dari goresan dan kerikil jalanan.",
   },
   {
-    // Dan di sini
     title: "On-Site Service",
     area: "Jabodetabek",
     desc: "Layanan profesional yang datang langsung ke garasi Anda. Efisiensi tanpa kompromi kualitas.",
@@ -32,7 +29,6 @@ export default function Services() {
             industri tertinggi.
           </p>
         </div>
-
         <div className="grid md:grid-cols-3 gap-1">
           {services.map((s, i) => (
             <div
